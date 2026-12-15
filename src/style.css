@@ -1,0 +1,73 @@
+@import '@fontsource/pixelify-sans/latin-400.css';
+@import '@fontsource/pixelify-sans/latin-ext-400.css';
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: #2a1418;
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#game {
+  position: fixed;
+  /* omijamy wycięcie aparatu i pasek Safari */
+  inset: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+#game canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* pole tekstowe nad canvasem (hasło, imię jamnika) */
+.pixel-input {
+  font-family: 'Pixelify Sans', monospace;
+  font-size: 16px; /* >= 16px, żeby iOS nie zoomował */
+  background: #f4e9d8;
+  color: #3a2a2a;
+  border: 3px solid #3a2a2a;
+  border-radius: 0;
+  padding: 6px 10px;
+  text-align: center;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+#rotate {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #2a1418;
+  color: #f4e9d8;
+  font-family: 'Pixelify Sans', monospace;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+#rotate p { font-size: 28px; margin: 16px 0 0; }
+#rotate small { font-size: 16px; opacity: .7; }
+
+/* Jamnik kręci się, sugerując obrót telefonu */
+.rotate-dog {
+  animation: spin 2.4s steps(6) infinite;
+  margin-bottom: 24px;
+}
+@keyframes spin {
+  0%, 30% { rotate: 0deg; }
+  60%, 100% { rotate: 90deg; }
+}
+
+@media (orientation: portrait) and (pointer: coarse) {
+  #rotate { display: flex; }
+}

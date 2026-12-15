@@ -1,0 +1,168 @@
+{
+ "offsetX": 128,
+ "wallTop": 8,
+ "floorTop": 56,
+ "floorBottom": 206,
+ "objects": [
+  {
+   "name": "glosnik",
+   "x": 88,
+   "y": 50,
+   "w": 16,
+   "h": 12,
+   "solid": true
+  },
+  {
+   "name": "glosnik",
+   "x": 226,
+   "y": 50,
+   "w": 16,
+   "h": 12,
+   "solid": true
+  },
+  {
+   "name": "dj",
+   "x": 112,
+   "y": 52,
+   "w": 100,
+   "h": 18,
+   "solid": true
+  },
+  {
+   "name": "scianka",
+   "x": 242,
+   "y": 76,
+   "w": 64,
+   "h": 11,
+   "solid": true
+  },
+  {
+   "name": "stol",
+   "x": 16,
+   "y": 74,
+   "w": 24,
+   "h": 116,
+   "solid": true
+  },
+  {
+   "name": "stol",
+   "x": 120,
+   "y": 172,
+   "w": 104,
+   "h": 18,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 42,
+   "y": 86,
+   "w": 13,
+   "h": 15,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 42,
+   "y": 108,
+   "w": 13,
+   "h": 15,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 42,
+   "y": 130,
+   "w": 13,
+   "h": 15,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 42,
+   "y": 152,
+   "w": 13,
+   "h": 15,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 42,
+   "y": 174,
+   "w": 13,
+   "h": 15,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 128,
+   "y": 162,
+   "w": 14,
+   "h": 12,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 152,
+   "y": 162,
+   "w": 14,
+   "h": 12,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 176,
+   "y": 162,
+   "w": 14,
+   "h": 12,
+   "solid": true
+  },
+  {
+   "name": "krzeslo",
+   "x": 200,
+   "y": 162,
+   "w": 14,
+   "h": 12,
+   "solid": true
+  },
+  {
+   "name": "roslina",
+   "x": 4,
+   "y": 54,
+   "w": 18,
+   "h": 10,
+   "solid": true
+  },
+  {
+   "name": "roslina",
+   "x": 360,
+   "y": 92,
+   "w": 18,
+   "h": 10,
+   "solid": true
+  },
+  {
+   "name": "roslina",
+   "x": 360,
+   "y": 150,
+   "w": 18,
+   "h": 10,
+   "solid": true
+  },
+  {
+   "name": "okno-balkon1",
+   "x": 303,
+   "y": 206,
+   "w": 21,
+   "h": 8,
+   "solid": false
+  },
+  {
+   "name": "okno-balkon2",
+   "x": 328,
+   "y": 206,
+   "w": 21,
+   "h": 8,
+   "solid": false
+  }
+ ]
+}
