@@ -3,3 +3,4 @@ dist
 assets-zrodla/*.zip
 assets-zrodla/*/
 .DS_Store
+kod-qr/
